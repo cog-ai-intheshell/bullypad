@@ -58,6 +58,26 @@ button {
   gap: 18px;
 }
 
+.title-stack {
+  min-width: 0;
+}
+
+.topbar-side {
+  display: flex;
+  align-items: end;
+  gap: 14px;
+}
+
+.brand-image {
+  width: clamp(92px, 12vw, 148px);
+  aspect-ratio: 1;
+  display: block;
+  border: 1px solid var(--stroke);
+  border-radius: 8px;
+  object-fit: cover;
+  box-shadow: var(--shadow);
+}
+
 .eyebrow {
   margin: 0 0 6px;
   color: var(--accent);
@@ -382,6 +402,16 @@ h1 {
   .topbar {
     align-items: start;
     flex-direction: column;
+  }
+
+  .topbar-side {
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .brand-image {
+    width: min(34vw, 132px);
   }
 
   .monitor {
