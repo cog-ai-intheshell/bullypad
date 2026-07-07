@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AZERTY Sound Keypad</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="stage" aria-label="Keypad sonore AZERTY">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">AZERTY Sound Keypad</p>
+            <h1>BULLY PAD</h1>
+          </div>
+          <div class="status-pill" id="audio-status">Prêt</div>
+        </header>
+
+        <section class="monitor" aria-label="État des touches et pistes">
+          <div class="active-keys-panel">
+            <span class="panel-label">Touches actives</span>
+            <div class="active-keys" id="active-keys">
+              <span class="empty-state">Aucune</span>
+            </div>
+          </div>
+
+          <div class="tracks-panel">
+            <div class="tracks-heading">
+              <span class="panel-label">Pistes</span>
+              <span class="track-count" id="track-count">0</span>
+            </div>
+            <div class="tracks" id="tracks">
+              <div class="empty-track">Aucune piste en cours</div>
+            </div>
+          </div>
+        </section>
+
+        <section class="keyboard-wrap" aria-label="Clavier français AZERTY">
+          <div class="keyboard" id="keyboard"></div>
+        </section>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
